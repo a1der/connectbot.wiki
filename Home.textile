@@ -1,1 +1,1 @@
-Welcome to the connectbot wiki!
+Everything but the source code is hosted at "Google Code Hosting.":http://connectbot.org/
