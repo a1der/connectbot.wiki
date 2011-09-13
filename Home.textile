@@ -1,1 +1,3 @@
-Everything but the source code is hosted at "Google Code Hosting.":http://connectbot.org/
+Everything is hosted at "Google Code Hosting.":http://connectbot.org/
+
+ConnectBot no longer uses GitHub for development.
